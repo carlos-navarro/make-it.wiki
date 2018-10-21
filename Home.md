@@ -20,6 +20,7 @@ Make it!
             - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         - Beginner
             - [Adafruit's Christmas Tree Decorations](Kits#christmas-tree-decorations)
+            - [Gakken Otona no Kagaku](Kits#otona-no-kagaku)
             - [LittelBit's KORG Synth Kit](Kits#synth-kit)
             - [Pimoroni's Christmas Tree Decorations](Kits#christmas-tree-decorations-1)
             - [Pi-top](Kits#pi-top)
@@ -31,6 +32,7 @@ Make it!
         - All prices
             - [Elenco's Snap Circuits](Kits#snap-circuits)
         -  two digits
+            - [Gakken Otona no Kagaku](Kits#otona-no-kagaku)
             - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         -  hundred bucks
             - [Adafruit's PIGRRL](Kits#pigrrl)
@@ -45,12 +47,14 @@ Make it!
             - [Pimoroni's Picade](Kits#picade)
             - [Pi-top](Kits#pi-top)
     - By Topic
-        - Games
-            - [Adafruit's PIGRRL](Kits#pigrrl)
-            - [Pimoroni's Picade](Kits#picade)
-        - Hacks
+        - Electronic Circuits, Computers
             - [Elenco's Snap Circuits](Kits#snap-circuits)
             - [Pi-top](Kits#pi-top)
+       - Gaming
+            - [Adafruit's PIGRRL](Kits#pigrrl)
+            - [Pimoroni's Picade](Kits#picade)
+        - Model Kits
+            - [Gakken Otona no Kagaku](Kits#otona-no-kagaku)
         - Music
             - [BOSE Build Headphones](Kits#headphones)
             - [BOSE Build Speaker Cube](Kits#speaker-cube)
