@@ -6,8 +6,9 @@
 
 ### PiGRRL
 
-- [Raspberry Pi Gameboy](https://learn.adafruit.com/pigrrl-raspberry-pi-gameboy/overview)
+- [Raspberry Pi Gameboy v1](https://learn.adafruit.com/pigrrl-raspberry-pi-gameboy/overview)
 - [Raspberry Pi Gameboy v2](https://learn.adafruit.com/pigrrl-2/overview)
+- [Raspberry Pi Pocket Gameboy](https://learn.adafruit.com/pocket-pigrrl)
 - [Raspberry Pi Gameboy Zero](https://learn.adafruit.com/pigrrl-zero/overview) 
 
 ## BOSE 
