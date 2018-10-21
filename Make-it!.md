@@ -1,18 +1,39 @@
 ## By company
 
-### [Adafruit](https://www.adafruit.com/): Unique & fun DIY electronics and kits.
-### [Elenco](https://www.elenco.com/): Learn by doing.
-### [LittleBits](https://littlebits.com/): Making change makers.
-### [Make](https://makezine.com/): DIY Projects and Ideas for Makers.
-### [Pimoroni](https://shop.pimoroni.com/): Tech treasure for makers
-### [Raspberry Pi](https://www.raspberrypi.org/): Teach, Learn, and Make with Raspberry Pi.
-### [Sparkfun](https://www.sparkfun.com/): Start something.
+### [Adafruit](https://www.adafruit.com/)
 
+Unique & fun DIY electronics and kits.
+
+### [Elenco](https://www.elenco.com/)
+
+Learn by doing.
+
+### [LittleBits](https://littlebits.com/)
+
+Making change makers.
+
+### [Make](https://makezine.com/)
+
+DIY Projects and Ideas for Makers.
+
+### [Pimoroni](https://shop.pimoroni.com/)
+
+Tech treasure for makers
+
+### [Raspberry Pi](https://www.raspberrypi.org/)
+
+Teach, Learn, and Make with Raspberry Pi.
+
+### [Sparkfun](https://www.sparkfun.com/)
+
+Start something.
 
 ## By people
 
 ### [Limor "Ladyada" Fried](https://www.adafruit.com/)
+
 ### [Ayah Bdeir](https://littlebits.com/)
+
 ### [Ian Lesnet](http://dangerousprototypes.com/)
 
 
