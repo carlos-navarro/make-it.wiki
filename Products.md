@@ -1,9 +1,5 @@
 ## Adafruit
 
-### Bus Pirate
-
-In-Circuit debugger to spy on your microcontroller code while it's working.
-
 ### Christmas Tree Decorations
 
 [Christmas Tree Decorations by Adafruit](https://blog.adafruit.com/2014/12/04/adafruit-holiday-gift-guide-2014-3d-printed-projects/)
@@ -29,6 +25,14 @@ In-Circuit debugger to spy on your microcontroller code while it's working.
 ### Printbot
 
 [One Printbot, a thousand robots](https://www.bq.com/en/printbot-evolution).
+
+## Dangerous Prototypes
+
+### Bus Pirate
+
+[Bus Pirate](http://dangerousprototypes.com/docs/Bus_Pirate)is an In-Circuit debugger to spy on your microcontroller code while it's working.
+
+Buy it from [Adafruit](https://www.adafruit.com/product/237) or [Sparkfun](https://www.sparkfun.com/products/12942).
 
 ## Elenco
 
