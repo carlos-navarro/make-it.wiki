@@ -11,6 +11,7 @@ Make it!
         -  12 and up
     - By Price
         -  two digits
+            - [Adafruit's PIGRRL](Kits#pigrrl): [All the right parts](https://www.adafruit.com/product/3014) EXCEPT the Raspberry Pi, case, battery, wires and hardware, and hand tools for soldering, cutting, etc.
         -  hundred bucks
             - [BQ's PrintBot](Kits#printbot)
             - [BQ's Zowi](Kits#zowi)
