@@ -17,6 +17,7 @@ Make it!
         -  three digits
     - By Topic
         - Games
+            - [Adafruit's PIGRRL](Products#pigrrl)
         - Hacks
         - Music
         - Robots
