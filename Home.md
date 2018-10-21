@@ -4,7 +4,7 @@ Make it!
 
 - [People](People)
 
-- [Poducts](Poducts)
+- [Products](Products)
 
     - By Age
 
