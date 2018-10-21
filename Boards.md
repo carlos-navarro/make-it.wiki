@@ -1,4 +1,4 @@
-Find the right board [here](https://makezine.com/comparison/boards/)
+Find the right board [here](https://makezine.com/comparison/boards/).
 
 ## Adafruit
 
@@ -38,6 +38,10 @@ ATMEL's ATmega328 based.
 
 ARM Cortex M0+ based.
 
+## [BeagleBone](https://beagleboard.org/)
+
+TODO
+
 ## [Micro::bit](https://microbit.org/)
 
 ARM Cortex M0+ based.
@@ -49,4 +53,4 @@ Development Environments:
 
 ## Raspberry Pi
 
-TBD
+TODO
