@@ -4,6 +4,8 @@
 
 Unique & fun DIY electronics and kits.
 
+### [Arduino](https://www.arduino.cc/)
+
 ### [Elenco](https://www.elenco.com/)
 
 Learn by doing.
@@ -49,6 +51,10 @@ All prices.
 
 100$ and up.
 
+- [Droid Inventor Kit](https://shop.littlebits.com/collections/kits/products/droid-inventor-kit)
+- [Synth Kit](https://shop.littlebits.com/collections/kits/products/synth-kit) co-designed with KORG
+- [Electronic Music Inventor Kit](https://shop.littlebits.com/collections/kits/products/littlebits-electronic-music-inventor-kit)
+
 ### Bus Pirate
 
 In-Circuit debugger to spy on your microcontroller code while it's working.
@@ -56,3 +62,16 @@ In-Circuit debugger to spy on your microcontroller code while it's working.
 ### Picade
 
 [The ultimate desktop retro arcade machine!](https://shop.pimoroni.com/products/picade)
+
+### Pi-top
+
+[A modular laptop powered by Raspberry-pi](https://pi-top.com/)
+
+### BOSE Build
+
+[Build ypur own BOSE product](https://build.bose.com/)
+
+### Teenage Engineering 
+
+[Pocket Operators](https://www.teenageengineering.com/products/po) are small, ultra portable music devices, with studio quality sound and the flexibility to make music on the go.
+
