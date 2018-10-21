@@ -37,7 +37,9 @@ In-Circuit debugger to spy on your microcontroller code while it's working.
 
 ## PiGRRL
 
-[Raspberry Pi Gameboy](https://learn.adafruit.com/pigrrl-raspberry-pi-gameboy/overview)
+- [Raspberry Pi Gameboy](https://learn.adafruit.com/pigrrl-raspberry-pi-gameboy/overview)
+- [Raspberry Pi Gameboy v2](https://learn.adafruit.com/pigrrl-2/overview)
+- [Raspberry Pi Gameboy Zero](https://learn.adafruit.com/pigrrl-zero/overview) 
 
 ## Christmas Tree Decorations
 
