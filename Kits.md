@@ -13,9 +13,15 @@
 
 ## BOSE 
 
-### BOSE Build
+[Bose Build](https://build.bose.com/)
 
-[Build ypur own BOSE product](https://build.bose.com/)
+### BOSE Build Headphones
+
+[Build ypur own BOSE Headphones](https://build.bose.com/products/bosebuild-headphones)
+
+### BOSE Build Speaker Cube
+
+[Build ypur own BOSE Headphones](https://build.bose.com/products/bosebuild-speaker-cube)
 
 ## BQ
 
