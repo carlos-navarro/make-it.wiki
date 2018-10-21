@@ -42,3 +42,13 @@ In-Circuit debugger to spy on your microcontroller code while it's working.
 ## Christmas Tree Decorations
 
 [Christmas Tree Decorations by Adafruit](https://blog.adafruit.com/2014/12/04/adafruit-holiday-gift-guide-2014-3d-printed-projects/)
+
+## BQ
+
+### Zowi
+
+[From toy to tool](https://www.bq.com/en/zowi).
+
+### Printbot
+
+[One Printbot, a thousand robots](https://www.bq.com/en/printbot-evolution).
