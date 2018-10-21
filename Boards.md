@@ -1,4 +1,5 @@
-Find the right board [here](https://makezine.com/comparison/boards/).
+
+[Make magazine](https://makezine.com/) hosts an excellent [guide to boards](https://makezine.com/comparison/boards/).
 
 ## Adafruit
 
