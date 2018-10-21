@@ -1,30 +1,16 @@
-## [Adafruit](https://www.adafruit.com/)
+- [Adafruit](https://www.adafruit.com/): Unique & fun DIY electronics and kits.
 
-Unique & fun DIY electronics and kits.
+- [Arduino](https://www.arduino.cc/)
 
-## [Arduino](https://www.arduino.cc/)
+- [Elenco](https://www.elenco.com/): Learn by doing.
 
-## [Elenco](https://www.elenco.com/)
+- [LittleBits](https://littlebits.com/): Making change makers.
 
-Learn by doing.
+- [Make](https://makezine.com/): DIY Projects and Ideas for Makers.
 
-## [LittleBits](https://littlebits.com/)
+- [Pimoroni](https://shop.pimoroni.com/): Tech treasure for makers
 
-Making change makers.
+- [Raspberry Pi](https://www.raspberrypi.org/): Teach, Learn, and Make with Raspberry Pi.
 
-## [Make](https://makezine.com/)
-
-DIY Projects and Ideas for Makers.
-
-### [Pimoroni](https://shop.pimoroni.com/)
-
-Tech treasure for makers
-
-### [Raspberry Pi](https://www.raspberrypi.org/)
-
-Teach, Learn, and Make with Raspberry Pi.
-
-### [Sparkfun](https://www.sparkfun.com/)
-
-Start something.
+- [Sparkfun](https://www.sparkfun.com/): Start something.
 
