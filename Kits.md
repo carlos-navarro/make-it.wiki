@@ -51,8 +51,6 @@ Ages from [8/5/12 and up](https://www.elenco.com/wp-content/uploads/2018/06/Snap
 
 All prices.
 
-
-
 ## LittleBits
 
 Prices from 100$ and up.
@@ -70,6 +68,10 @@ Prices from 100$ and up.
 [Electronic Music Inventor Kit](https://shop.littlebits.com/collections/kits/products/littlebits-electronic-music-inventor-kit)
 
 ## Pimoroni
+
+### Christmas Tree Decorations
+
+[Christmas Tree Decorations by Pimoroni](https://learn.pimoroni.com/tutorial/tanya/santabot-xmas-timer)
 
 ### Picade
 
