@@ -6,7 +6,7 @@
 
 - [LittleBits](https://littlebits.com/): Making change makers.
 
-- [Make](https://makezine.com/): DIY Projects and Ideas for Makers.
+- [Make Magazine](https://makezine.com/): DIY Projects and Ideas for Makers.
 
 - [Pimoroni](https://shop.pimoroni.com/): Tech treasure for makers
 
