@@ -4,9 +4,10 @@ Make it!
 - [People](People)
 - [Products](Kits)
     - By Age
+        - All Ages
+            - [Elenco's Snap Circuits](Kits#snap-circuits
         -  5 and up
             - [BQ's Zowi](Kits#zowi)
-            - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         -  8 and up
             - [BOSE Build Headphones](Kits#headphones)
             - [BOSE Build Speaker Cube](Kits#speaker-cube)
@@ -14,6 +15,7 @@ Make it!
             - [LittelBit's Droid Inventor Kit](Kits#droid-inventor-kit)
             - [LittelBit's Music Inventor Kit](Kits#music-inventor-kit) 
         -  12 and up
+            - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         - Beginner
             - [Adafruit's Christmas Tree Decorations](Kits#christmas-tree-decorations)
             - [LittelBit's KORG Synth Kit](Kits#synth-kit)
