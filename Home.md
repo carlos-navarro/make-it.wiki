@@ -11,8 +11,8 @@ Make it!
         -  12 and up
     - By Price
         -  two digits
-            - [Adafruit's PIGRRL](Kits#pigrrl): [All the right parts](https://www.adafruit.com/product/3014) EXCEPT the Raspberry Pi, case, battery, wires and hardware, and hand tools for soldering, cutting, etc.
         -  hundred bucks
+            - [Adafruit's PIGRRL](Kits#pigrrl): [All the right parts](https://www.adafruit.com/product/3014) EXCEPT the Raspberry Pi, case, battery, wires and hardware, and hand tools for soldering, cutting, etc.
             - [BQ's PrintBot](Kits#printbot)
             - [BQ's Zowi](Kits#zowi)
         -  three digits
@@ -23,8 +23,9 @@ Make it!
         - Hacks
             - [Pi-top](Kits#pi-top)
         - Music
-            - [BOSE's BOSE Build](Kits#bose-build)
-            - [LittelBit's Synth Kit](Kits#synth-kit)
+            - [BOSE Build Headphones](Kits#headphones)
+            - [BOSE's BOSE Speaker Cube](Kits#speaker-cube)
+            - [LittelBit's KORG Synth Kit](Kits#synth-kit)
             - [LittelBit's Music Inventor Kit](Kits#music-inventor-kit)
             - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         - Robots
