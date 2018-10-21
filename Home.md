@@ -10,7 +10,11 @@ Make it!
 
         -  5 and up
 
+            - [BQ's Zowi](Products#zowi)
+
         -  8 and up
+
+            - [BQ's PrintBot](Products#printbot)
 
         -  12 and up
 
@@ -19,6 +23,9 @@ Make it!
         -  two digits
 
         -  hundred bucks
+
+            - [BQ's PrintBot](Products#printbot)
+            - [BQ's Zowi](Products#zowi)
 
         -  three digits
 
@@ -31,4 +38,8 @@ Make it!
         - Music
 
         - Robots
+
+            - [BQ's PrintBot](Products#printbot)
+
+            - [BQ's Zowi](Products#zowi)
 
