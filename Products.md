@@ -1,49 +1,24 @@
+## Adafruit
 
-
-
-## Snap Circuits
-
-Ages from [8/5/12 and up](https://www.elenco.com/wp-content/uploads/2018/06/Snap-Circuits-Products-Summary.pdf), Elenco’s Snap Circuits makes learning electronics easy and fun! Just follow the colourful pictures in the manual and build exciting projects.
-
-All prices.
-
-## LittleBits
-
-Prices from 100$ and up.
-
-- [Droid Inventor Kit](https://shop.littlebits.com/collections/kits/products/droid-inventor-kit)
-- [Synth Kit](https://shop.littlebits.com/collections/kits/products/synth-kit) co-designed with KORG
-- [Electronic Music Inventor Kit](https://shop.littlebits.com/collections/kits/products/littlebits-electronic-music-inventor-kit)
-
-## Bus Pirate
+### Bus Pirate
 
 In-Circuit debugger to spy on your microcontroller code while it's working.
 
-## Picade
+### Christmas Tree Decorations
 
-[The ultimate desktop retro arcade machine!](https://shop.pimoroni.com/products/picade)
+[Christmas Tree Decorations by Adafruit](https://blog.adafruit.com/2014/12/04/adafruit-holiday-gift-guide-2014-3d-printed-projects/)
 
-## Pi-top
-
-[A modular laptop powered by Raspberry-pi](https://pi-top.com/)
-
-## BOSE Build
-
-[Build ypur own BOSE product](https://build.bose.com/)
-
-## Teenage Engineering 
-
-[Pocket Operators](https://www.teenageengineering.com/products/po) are small, ultra portable music devices, with studio quality sound and the flexibility to make music on the go.
-
-## PiGRRL
+### PiGRRL
 
 - [Raspberry Pi Gameboy](https://learn.adafruit.com/pigrrl-raspberry-pi-gameboy/overview)
 - [Raspberry Pi Gameboy v2](https://learn.adafruit.com/pigrrl-2/overview)
 - [Raspberry Pi Gameboy Zero](https://learn.adafruit.com/pigrrl-zero/overview) 
 
-## Christmas Tree Decorations
+## BOSE 
 
-[Christmas Tree Decorations by Adafruit](https://blog.adafruit.com/2014/12/04/adafruit-holiday-gift-guide-2014-3d-printed-projects/)
+### BOSE Build
+
+[Build ypur own BOSE product](https://build.bose.com/)
 
 ## BQ
 
@@ -54,3 +29,45 @@ In-Circuit debugger to spy on your microcontroller code while it's working.
 ### Printbot
 
 [One Printbot, a thousand robots](https://www.bq.com/en/printbot-evolution).
+
+## Elenco
+
+### Snap Circuits
+
+Ages from [8/5/12 and up](https://www.elenco.com/wp-content/uploads/2018/06/Snap-Circuits-Products-Summary.pdf), Elenco’s Snap Circuits makes learning electronics easy and fun! Just follow the colourful pictures in the manual and build exciting projects.
+
+All prices.
+
+
+
+## LittleBits
+
+Prices from 100$ and up.
+
+### Droid Inventor Kit
+
+[Droid Inventor Kit](https://shop.littlebits.com/collections/kits/products/droid-inventor-kit)
+
+### Synth Kit
+
+[Synth Kit](https://shop.littlebits.com/collections/kits/products/synth-kit) co-designed with KORG
+
+### Music Inventor Kit
+
+[Electronic Music Inventor Kit](https://shop.littlebits.com/collections/kits/products/littlebits-electronic-music-inventor-kit)
+
+## Pimoroni
+
+### Picade
+
+[The ultimate desktop retro arcade machine!](https://shop.pimoroni.com/products/picade)
+
+## Pi-top
+
+[A modular laptop powered by Raspberry-pi](https://pi-top.com/)
+
+## Teenage Engineering 
+
+### Pocket Operators
+
+[Pocket Operators](https://www.teenageengineering.com/products/po) are small, ultra portable music devices, with studio quality sound and the flexibility to make music on the go.
