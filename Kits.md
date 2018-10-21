@@ -11,6 +11,8 @@
 - [Raspberry Pi Pocket Gameboy](https://learn.adafruit.com/pocket-pigrrl)
 - [Raspberry Pi Gameboy Zero](https://learn.adafruit.com/pigrrl-zero/overview) 
 
+[All the right parts for v2](https://www.adafruit.com/product/3014) EXCEPT the Raspberry Pi, case, battery, wires and hardware, and hand tools for soldering, cutting, etc.
+
 ## BOSE 
 
 [Bose Build](https://build.bose.com/)
