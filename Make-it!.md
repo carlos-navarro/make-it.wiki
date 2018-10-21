@@ -43,13 +43,13 @@ Start something.
 
 ### Snap Circuits
 
-From [8/5/12 and up](https://www.elenco.com/wp-content/uploads/2018/06/Snap-Circuits-Products-Summary.pdf), Elenco’s Snap Circuits makes learning electronics easy and fun! Just follow the colourful pictures in the manual and build exciting projects.
+Ages from [8/5/12 and up](https://www.elenco.com/wp-content/uploads/2018/06/Snap-Circuits-Products-Summary.pdf), Elenco’s Snap Circuits makes learning electronics easy and fun! Just follow the colourful pictures in the manual and build exciting projects.
 
 All prices.
 
 ### LittleBits
 
-100$ and up.
+Prices from 100$ and up.
 
 - [Droid Inventor Kit](https://shop.littlebits.com/collections/kits/products/droid-inventor-kit)
 - [Synth Kit](https://shop.littlebits.com/collections/kits/products/synth-kit) co-designed with KORG
