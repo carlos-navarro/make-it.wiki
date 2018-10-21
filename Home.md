@@ -2,24 +2,31 @@ Make it!
 
 - [Companies](Companies)
 - [People](People)
-- [Products](Products)
+- [Products](Kits)
     - By Age
         -  5 and up
-            - [BQ's Zowi](Products#zowi)
+            - [BQ's Zowi](Kits#zowi)
         -  8 and up
-            - [BQ's PrintBot](Products#printbot)
+            - [BQ's PrintBot](Kits#printbot)
         -  12 and up
     - By Price
         -  two digits
         -  hundred bucks
-            - [BQ's PrintBot](Products#printbot)
-            - [BQ's Zowi](Products#zowi)
+            - [BQ's PrintBot](Kits#printbot)
+            - [BQ's Zowi](Kits#zowi)
         -  three digits
     - By Topic
         - Games
-            - [Adafruit's PIGRRL](Products#pigrrl)
+            - [Adafruit's PIGRRL](Kits#pigrrl)
+            - [Pimoroni's Picade](Kits#picade)
         - Hacks
+            - [Pi-top](Kits#pi-top)
         - Music
+            - [BOSE's BOSE Build](Kits#bose-build)
+            - [LittelBit's Synth Kit](Kits#synth-kit)
+            - [LittelBit's Music Inventor Kit](Kits#music-inventor-kit)
+            - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         - Robots
-            - [BQ's PrintBot](Products#printbot)
-            - [BQ's Zowi](Products#zowi)
+            - [BQ's PrintBot](Kits#printbot)
+            - [BQ's Zowi](Kits#zowi)
+            - [LittelBit's Driod Inventor Kit](Kits#droid-inventor-kit)
