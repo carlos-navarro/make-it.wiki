@@ -6,16 +6,38 @@ Make it!
     - By Age
         -  5 and up
             - [BQ's Zowi](Kits#zowi)
+            - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         -  8 and up
+            - [BOSE Build Headphones](Kits#headphones)
+            - [BOSE Build Speaker Cube](Kits#speaker-cube)
             - [BQ's PrintBot](Kits#printbot)
+            - [LittelBit's Droid Inventor Kit](Kits#droid-inventor-kit)
+            - [LittelBit's Music Inventor Kit](Kits#music-inventor-kit) 
         -  12 and up
+        - Beginner
+            - [Adafruit's Christmas Tree Decorations](Kits#christmas-tree-decorations)
+            - [LittelBit's KORG Synth Kit](Kits#synth-kit)
+            - [Pimoroni's Christmas Tree Decorations](Kits#christmas-tree-decorations-1)
+            - [Pi-top](Kits#pi-top)
+        - Intermediate
+            - [Adafruit's PIGRRL](Kits#pigrrl)
+            - [Pimoroni's Picade](Kits#picade)
+        - Professional
     - By Price
         -  two digits
+            - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         -  hundred bucks
             - [Adafruit's PIGRRL](Kits#pigrrl)
+            - [BOSE Build Speaker Cube](Kits#speaker-cube)
             - [BQ's PrintBot](Kits#printbot)
             - [BQ's Zowi](Kits#zowi)
+            - [LittelBit's Droid Inventor Kit](Kits#droid-inventor-kit)
+            - [LittelBit's Music Inventor Kit](Kits#music-inventor-kit) 
         -  three digits
+            - [BOSE Build Headphones](Kits#headphones)
+            - [LittelBit's KORG Synth Kit](Kits#synth-kit)
+            - [Pimoroni's Picade](Kits#picade)
+            - [Pi-top](Kits#pi-top)
     - By Topic
         - Games
             - [Adafruit's PIGRRL](Kits#pigrrl)
@@ -31,4 +53,4 @@ Make it!
         - Robots
             - [BQ's PrintBot](Kits#printbot)
             - [BQ's Zowi](Kits#zowi)
-            - [LittelBit's Driod Inventor Kit](Kits#droid-inventor-kit)
+            - [LittelBit's Droid Inventor Kit](Kits#droid-inventor-kit)
