@@ -51,6 +51,16 @@ Ages from [8/5/12 and up](https://www.elenco.com/wp-content/uploads/2018/06/Snap
 
 All prices.
 
+## Gakken 
+
+### [Otona no Kagaku](http://otonanokagaku.net/english/)
+
+All prices
+
+## [Haynes](https://haynes.com/)
+
+### [FM Radio Advent Calendar](https://www.amazon.es/Haynes-Build-Retro-Advent-Calendar/dp/3645653562)
+
 ## LittleBits
 
 Prices from 100$ and up.
