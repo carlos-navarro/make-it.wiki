@@ -2,7 +2,9 @@ Make it!
 
 - [Companies](Companies)
 - [People](People)
-- [Products](Kits)
+- [Boards & Development Kits](Boards)
+- [Programming Languages & Development Environments](Coding)
+- [DIY Kits](Kits)
     - By Age
         - All Ages
             - [Elenco's Snap Circuits](Kits#snap-circuits)
