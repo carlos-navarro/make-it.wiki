@@ -5,7 +5,7 @@ Make it!
 - [Products](Kits)
     - By Age
         - All Ages
-            - [Elenco's Snap Circuits](Kits#snap-circuits
+            - [Elenco's Snap Circuits](Kits#snap-circuits)
         -  5 and up
             - [BQ's Zowi](Kits#zowi)
         -  8 and up
@@ -26,6 +26,8 @@ Make it!
             - [Pimoroni's Picade](Kits#picade)
         - Professional
     - By Price
+        - All prices
+            - [Elenco's Snap Circuits](Kits#snap-circuits)
         -  two digits
             - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
         -  hundred bucks
@@ -45,6 +47,7 @@ Make it!
             - [Adafruit's PIGRRL](Kits#pigrrl)
             - [Pimoroni's Picade](Kits#picade)
         - Hacks
+            - [Elenco's Snap Circuits](Kits#snap-circuits)
             - [Pi-top](Kits#pi-top)
         - Music
             - [BOSE Build Headphones](Kits#headphones)
