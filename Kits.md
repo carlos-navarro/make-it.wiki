@@ -36,4 +36,9 @@ In-Circuit debugger to spy on your microcontroller code while it's working.
 [Pocket Operators](https://www.teenageengineering.com/products/po) are small, ultra portable music devices, with studio quality sound and the flexibility to make music on the go.
 
 ## PiGRRL
+
 [Raspberry Pi Gameboy](https://learn.adafruit.com/pigrrl-raspberry-pi-gameboy/overview)
+
+## Christmas Tree Decorations
+
+[Christmas Tree Decorations by Adafruit](https://blog.adafruit.com/2014/12/04/adafruit-holiday-gift-guide-2014-3d-printed-projects/)
