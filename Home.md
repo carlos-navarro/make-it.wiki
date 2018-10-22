@@ -8,6 +8,8 @@ Make it!
     - By Age
         - All Ages
             - [Elenco's Snap Circuits](Kits#snap-circuits)
+        -  3 and up
+            - [TTS Bee-Bot](Kits#bee-bot)
         -  5 and up
             - [BQ's Zowi](Kits#zowi)
         -  8 and up
