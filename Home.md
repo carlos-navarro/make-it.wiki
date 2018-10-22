@@ -36,6 +36,7 @@ Make it!
         -  two digits
             - [Gakken Otona no Kagaku](Kits#otona-no-kagaku)
             - [Teenage Engineering's Pocket Operators](Kits#pocket-operators)
+            - [TTS Bee-Bot](Kits#bee-bot)
         -  hundred bucks
             - [Adafruit's PIGRRL](Kits#pigrrl)
             - [BOSE Build Speaker Cube](Kits#speaker-cube)
@@ -67,3 +68,4 @@ Make it!
             - [BQ's PrintBot](Kits#printbot)
             - [BQ's Zowi](Kits#zowi)
             - [LittelBit's Droid Inventor Kit](Kits#droid-inventor-kit)
+            - [TTS Bee-Bot](Kits#bee-bot)
