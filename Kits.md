@@ -97,6 +97,10 @@ Prices from 100$ and up.
 
 [Pocket Operators](https://www.teenageengineering.com/products/po) are small, ultra portable music devices, with studio quality sound and the flexibility to make music on the go.
 
+### Play Date
+
+[Play Date](https://play.date/) is a retro console from [Teenage Engineering](https://www.teenageengineering.com/) and [Panic Software](https://panic.com/).
+ 
 ## [TTS International Schools](https://www.tts-international.com)
 
 ### [Bee Bot](https://www.tts-international.com/bee-bot-rechargeable-floor-robot/1001794.html)
